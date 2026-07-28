@@ -1,0 +1,6 @@
+{
+  "product": "Marketing OS",
+  "version": "1.0",
+  "cover_base_url_template": "https://raw.githubusercontent.com/kodiac72/marketing-os/main/assets/covers/{filename}",
+  "notion_root": "https://app.notion.com/p/3aa59b38d9e78186a0e1da5f73dbd187"
+}
